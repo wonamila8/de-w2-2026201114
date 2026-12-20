@@ -1,0 +1,11 @@
+﻿addim,evvel_setir,sonra_setir,tesir_eden_setir,sebeb
+unikalliq_sifaris,61487,61123,364,Tam tekrar setirler geliri iki defe sayir
+tamliq_amount,61123,60917,206,N/A meblegi texmin etmek uydurma gelir yaradar
+duzgunluk_menfi,60917,60584,333,Sifaris meblegi menfi ola bilmez
+vaxtinda_olma,60584,60462,122,"Data 2026-ci ile aiddir, 2027 tarixi sehvdir"
+ardicilliq_status,60462,60462,15157,Completed ve completed eyni statusdur
+ardicilliq_seher,2147,2147,1272,Eyni seher muxtelif yazilib
+ardicilliq_telefon,2147,2147,2147,Bir telefon formati
+deqiqlik_outlier,60462,60370,92,"969 ile 3290 arasinda bosluq var, boyukler sehv sayildi"
+unikalliq_musteri,2147,2123,24,Tekrar musteri sifarisi ikiqat edir
+birlesdirme,60370,60370,807,Musterisi tapilmayanlar saxlanildi
